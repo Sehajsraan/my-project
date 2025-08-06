@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration Form</title>
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:system-ui,sans-serif;
+}
+body{
+  min-height:100vh;
+  background:url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1650&q=80') center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.form-wrapper{
+  width:90%;
+  max-width:480px;
+  background:rgba(255,245,230,0.93);
+  border:5px solid #ff9d00;
+  border-radius:16px;
+  padding:2.5rem 2rem;
+  box-shadow:0 0 20px rgba(0,0,0,.25);
+}
+h1{
+  color:#ff9d00;
+  text-align:center;
+  margin-bottom:1.5rem;
+}
+label{
+  color:#333;
+  font-weight:600;
+  display:block;
+  margin-top:1rem;
+}
+input[type="text"],
+input[type="email"],
+input[type="number"]{
+  width:100%;
+  padding:.65rem .9rem;
+  margin-top:.35rem;
+  border:2px solid #ccc;
+  border-radius:8px;
+  transition:border-color .3s;
+}
+input[type="radio"]{
+  accent-color:#ff9d00;
+  margin-right:.35rem;
+}
+input:focus{
+  border-color:#ff9d00;
+  outline:none;
+}
+button{
+  width:100%;
+  margin-top:1.8rem;
+  padding:.8rem;
+  background:#ff9d00;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  font-size:1.05rem;
+  font-weight:700;
+  cursor:pointer;
+  transition:background .25s;
+}
+button:hover{
+  background:#e38600;
+}
+</style>
+</head>
+<body>
+<div class="form-wrapper">
+  <h1>Student Registration Form</h1>
+  <form>
+    <label>
+      Name
+      <input type="text" placeholder="Enter your full name" required>
+    </label>
+    <label>
+      Email
+      <input type="email" placeholder="Enter your email" required>
+    </label>
+    <label>
+      Age
+      <input type="number" placeholder="Enter your age" min="1" required>
+    </label>
+    <label style="margin-top:1.25rem;">Gender</label>
+    <label><input type="radio" name="gender" value="male" required>Male</label>
+    <label><input type="radio" name="gender" value="female">Female</label>
+    <button type="submit">Register</button>
+  </form>
+</div>
+</body>
+</html>
